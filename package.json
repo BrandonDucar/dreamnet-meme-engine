@@ -1,0 +1,11 @@
+{
+  "name": "dreamnet-meme-engine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "description": "Offline creative drafts, remix receipts, and evidence-aware A/B comparisons.",
+  "engines": { "node": ">=22" },
+  "exports": "./src/engine.mjs",
+  "scripts": { "test": "node --test", "demo": "node examples/demo.mjs" }
+}
